@@ -6,7 +6,7 @@
 
 ## 🌱 Currently building
 
-**[Paochi](https://github.com/niuerben/paochi) · 泡池求职 Agent**　`v1.0.0`　`TypeScript`
+**[Paochi](https://github.com/niuerben/paochi) · 泡池，你的个人求职助理**　`v1.0.0`　`TypeScript`
 
 本地优先的个人求职智能体桌面工作台。
 
@@ -16,7 +16,7 @@
 
 ## 🍃 Other works
 
-**[trip_agent](https://github.com/niuerben/trip_agent) · 行旅大师**　`Python`
+**[trip_agent](https://github.com/niuerben/trip_agent) · 行旅天下**　`Python`
 
 基于 ReAct 的智能旅行规划系统，结合向量检索、高德地图实时数据与对话式行程调整。
 
