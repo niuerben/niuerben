@@ -1,57 +1,25 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+  <img src="./assets/banner-light.png" width="100%" alt="Hey, I'm niuerben. Independent builder exploring meaningful AI agents. Less, but better.">
+</picture>
 
-<img src="assets/banner.svg" width="100%" alt="niuerben — Building local-first AI agents. Less, but better." />
+## 🌱 Currently building
 
-<br />
+**[Paochi](https://github.com/niuerben/paochi) · 泡池求职 Agent**　`v1.0.0`　`TypeScript`
 
-<p>
-  <a href="https://niuerben.top">
-    <img src="https://img.shields.io/badge/WEB-niuerben.top-F8FAFC?style=flat-square&labelColor=FFFFFF&color=F8FAFC&logo=safari&logoColor=0F172A" alt="Website" />
-  </a>
-  &nbsp;
-  <a href="mailto:niuerben@outlook.com">
-    <img src="https://img.shields.io/badge/MAIL-niuerben@outlook.com-F8FAFC?style=flat-square&labelColor=FFFFFF&color=F8FAFC&logo=maildotru&logoColor=0F172A" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/niuerben/paochi/releases/latest">
-    <img src="https://img.shields.io/badge/LATEST-Paochi_v1.0.0-EFF6FF?style=flat-square&labelColor=2563EB&color=EFF6FF" alt="Paochi Latest Release" />
-  </a>
-</p>
+本地优先的个人求职智能体桌面工作台。
 
-</div>
+7×24 自动巡航搜岗、AI 深度匹配、单话题对话舱、一键批量直投。
+
+[下载安装包 ↗](https://github.com/niuerben/paochi/releases/latest)　·　[查看仓库 ↗](https://github.com/niuerben/paochi)
+
+## 🍃 Other works
+
+**[trip_agent](https://github.com/niuerben/trip_agent) · 行旅大师**　`Python`
+
+基于 ReAct 的智能旅行规划系统，结合向量检索、高德地图实时数据与对话式行程调整。
 
 ---
 
-## 精选作品
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/niuerben/paochi">
-        <img src="assets/icon-paochi.svg" width="38" height="38" alt="paochi" />
-      </a>
-      <br /><br />
-      <strong><a href="https://github.com/niuerben/paochi">paochi</a></strong> &nbsp;<code>Desktop · TypeScript</code><br />
-      <sub>泡池求职 Agent</sub>
-      <p>本地优先的个人求职智能体桌面工作台。7×24 自动巡航搜岗、AI 深度匹配、单话题对话舱、一键批量直投。</p>
-      <a href="https://github.com/niuerben/paochi/releases/latest">下载安装包 ↗</a> &nbsp;·&nbsp; <a href="https://github.com/niuerben/paochi">查看仓库 ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/niuerben/trip_agent">
-        <img src="assets/icon-trip.svg" width="38" height="38" alt="trip_agent" />
-      </a>
-      <br /><br />
-      <strong><a href="https://github.com/niuerben/trip_agent">trip_agent</a></strong> &nbsp;<code>Agent · Python</code><br />
-      <sub>行旅大师</sub>
-      <p>ReAct 智能旅行规划系统。结合 Chroma 混合 POI 向量检索、高德地图实时数据与对话式局部行程精修。</p>
-      <a href="https://github.com/niuerben/trip_agent">查看仓库 ↗</a>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<div align="center">
-  <sub>Less, but better. &nbsp;·&nbsp; <a href="https://niuerben.top">niuerben.top</a> &nbsp;·&nbsp; <a href="mailto:niuerben@outlook.com">niuerben@outlook.com</a></sub>
-</div>
-
+**Let's connect.**　[Website ↗](https://niuerben.top)　·　[Email ↗](mailto:niuerben@outlook.com)
