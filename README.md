@@ -10,7 +10,7 @@
 
 本地优先的个人求职智能体桌面工作台。
 
-7×24 自动巡航搜岗、AI 深度匹配、单话题对话舱、一键批量直投。
+7×24 自动巡航搜岗、AI 深度匹配、单话题对话舱、面试真题整理。
 
 [下载安装包 ↗](https://github.com/niuerben/paochi/releases/latest)　·　[查看仓库 ↗](https://github.com/niuerben/paochi)
 
